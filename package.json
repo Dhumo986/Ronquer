@@ -1,0 +1,12 @@
+{
+  "name": "ronquer",
+  "version": "1.0.0",
+  "description": "Run the streets. Own the map.",
+  "private": true,
+  "scripts": {
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "db:up": "docker-compose up -d",
+    "db:down": "docker-compose down"
+  }
+}

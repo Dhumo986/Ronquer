@@ -1,0 +1,16 @@
+version: '3.9'
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: ronquer_db
+    environment:
+      POSTGRES_USER: ronquer
+      POSTGRES_PASSWORD: ronquer
+      POSTGRES_DB: ronquer_db
+    ports:
+      - '5432:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./apps/backend/src/db/init.sql:/docker-entrypoint-initdb.d/init.sql
+volumes:
+  pgdata:
