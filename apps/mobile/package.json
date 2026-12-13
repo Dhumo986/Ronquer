@@ -8,24 +8,24 @@
     "ios": "expo start --ios"
   },
   "dependencies": {
-    "@babel/runtime": "^7.28.6",
-    "@react-native-async-storage/async-storage": "^2.2.0",
+    "@babel/runtime": "^7.25.0",
+    "@expo/metro-runtime": "~4.0.0",
     "@ronquer/shared": "workspace:*",
     "@tanstack/react-query": "^5.0.0",
-    "axios": "^1.6.0",
-    "expo": "~54.0.33",
-    "expo-location": "~19.0.8",
-    "expo-router": "~6.0.23",
-    "expo-status-bar": "~3.0.9",
-    "react": "19.1.0",
-    "react-dom": "^19.1.0",
-    "react-native": "0.81.5",
-    "react-native-maps": "1.20.1",
-    "react-native-web": "^0.21.2",
-    "zustand": "^5.0.0"
+    "expo": "~52.0.46",
+    "expo-location": "~18.0.10",
+    "expo-router": "~4.0.17",
+    "expo-status-bar": "~2.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-maps": "1.18.0",
+    "react-native-screens": "4.4.0",
+    "react-native-web": "~0.19.13",
+    "zustand": "^4.5.0"
   },
   "devDependencies": {
-    "@types/react": "~19.1.17",
+    "@types/react": "~18.3.0",
     "typescript": "^5.3.3"
   }
 }

@@ -1,5 +1,33 @@
 {
-  "plugins": [
-    "expo-router"
-  ]
+  "expo": {
+    "name": "Ronquer",
+    "slug": "ronquer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "ronquer",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Ronquer needs your location to track runs and claim territory.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Ronquer needs your location to track runs and claim territory."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Ronquer needs your location to track runs and claim territory."
+        }
+      ]
+    ]
+  }
 }

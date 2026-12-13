@@ -38,7 +38,8 @@ export async function authRoutes(app: FastifyInstance) {
   app.post('/login', async (req, reply) => {
     const { email, password } = req.body as any
     const result = await db.query(
-      'SELECT * FROM users WHERE email=$1 AND password=$2',
+      `SELECT id, username, email, color, created_at FROM users
+       WHERE email=$1 AND password=$2`,
       [email, hashPassword(password)]
     )
     if (result.rows.length === 0)

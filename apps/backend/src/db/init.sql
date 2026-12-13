@@ -35,7 +35,7 @@ CREATE INDEX IF NOT EXISTS idx_run_points_location ON run_points USING GIST(loca
 
 CREATE TABLE IF NOT EXISTS territories (
   id         UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
-  user_id    UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  user_id    UUID NOT NULL UNIQUE REFERENCES users(id) ON DELETE CASCADE,
   zone       GEOGRAPHY(Polygon, 4326) NOT NULL,
   area_m2    FLOAT NOT NULL DEFAULT 0,
   created_at TIMESTAMPTZ DEFAULT NOW(),
